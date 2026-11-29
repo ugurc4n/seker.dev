@@ -1,60 +1,45 @@
-import React from 'react'
-import Image from 'next/image'
-import Instagram from '../assets/instagram.svg'
-import Twitter from '../assets/twitter.svg'
-import Linkedin from '../assets/linkedin.svg'
-import Mail from '../assets/mail.svg'
+import { LinkedinLogo, PaperPlaneTilt } from '@phosphor-icons/react/ssr'
+import { links } from '../i18n/content'
+import Reveal from './Reveal'
+import Magnetic from './Magnetic'
 
-function Contact() {
+export default function Contact({ t }) {
   return (
-    <div>
-      <div className='flex flex-col'>
-        <h2 className='text-[#FBFBFB] text-[28px]/[72px] font-bold hidden lg:block'>İletişime Geç</h2>
-        <div className='flex'>
-          <div className='mr-4'>
-            <a href='mailto:ugur@seker.dev' target='_blank'>
-              <Image
-                alt='mail'
-                src={Mail}
-                width={30}
-                height={30}
-              />
-            </a>
-          </div>
-          <div className='mr-4'>
-            <a href='https://www.linkedin.com/in/ugur-seker/' target='_blank'>
-              <Image
-                alt='linkedin'
-                src={Linkedin}
-                width={30}
-                height={30}
-              />
-            </a>
-          </div>
-          <div className='mr-4'>
-            <a href='https://www.instagram.com/uguurseker' target='_blank'>
-              <Image
-                alt='instagram'
-                src={Instagram}
-                width={30}
-                height={30}
-              />
-            </a>
-          </div>
-          <div>
-            <a href='https://twitter.com/ugurseker0' target='_blank'>
-              <Image
-                alt='twitter'
-                src={Twitter}
-                width={30}
-                height={30}
-              />
-            </a>
-          </div>
-        </div>
+    <section id="contact" className="relative isolate scroll-mt-20 overflow-hidden py-28 md:py-40">
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <div className="absolute left-1/3 top-1/4 h-[30rem] w-[30rem] animate-drift rounded-full bg-brand/15 blur-[130px] motion-reduce:animate-none" />
+        <div className="absolute right-0 top-0 h-[24rem] w-[24rem] animate-drift rounded-full bg-wave/15 blur-[130px] [animation-delay:-7s] motion-reduce:animate-none" />
       </div>
-    </div>
+
+      <div className="mx-auto max-w-7xl px-5 md:px-8">
+        <Reveal>
+          <h2 className="max-w-[15ch] font-display text-5xl font-extrabold leading-[1.04] tracking-[-0.035em] md:text-7xl lg:text-8xl">
+            {t.contact.title}
+          </h2>
+          <p className="mt-6 max-w-[52ch] text-lg text-zinc-400">{t.contact.sub}</p>
+        </Reveal>
+
+        <Reveal delay={0.15} className="mt-10 flex flex-wrap items-center gap-4">
+          <Magnetic>
+            <a
+              href={links.mailto}
+              className="inline-flex items-center gap-2 rounded-full bg-brand px-8 py-4 text-lg font-semibold text-ink transition-transform active:scale-[0.98]"
+            >
+              {t.cta.contact}
+              <PaperPlaneTilt size={20} weight="bold" aria-hidden />
+            </a>
+          </Magnetic>
+          <a
+            href={links.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-white/15 px-8 py-4 text-lg font-semibold text-white transition-colors hover:border-white/40 active:scale-[0.98]"
+          >
+            LinkedIn
+            <LinkedinLogo size={20} weight="bold" aria-hidden />
+          </a>
+        </Reveal>
+      </div>
+    </section>
   )
 }
-
-export default Contact

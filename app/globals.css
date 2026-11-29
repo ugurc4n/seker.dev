@@ -1,36 +1,52 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500&display=swap');
+@import "tailwindcss";
 
+/*
+  Design tokens
+  - Theme: dark only (brand choice), off-black base.
+  - Accent: brand green, paired with wave blue only inside the brand gradient.
+  - Radius: cards rounded-3xl, every interactive element (buttons, chips, toggles) fully rounded.
+  - z-index scale: nav 40, skip link 50.
+*/
+@theme inline {
+  --color-ink: #09090b;
+  --color-ink-raised: #111114;
+  --color-brand: #3bf686;
+  --color-wave: #4ca9ff;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --animate-marquee: marquee 38s linear infinite;
+  --animate-spin-slow: spin 16s linear infinite;
+  --animate-drift: drift 18s ease-in-out infinite alternate;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes drift {
+    from { transform: translate3d(0, 0, 0) scale(1); }
+    to { transform: translate3d(8%, 6%, 0) scale(1.12); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 
 body {
-  background: #272727;
+  background-color: var(--color-ink);
 }
-.cover-text {
-  background: linear-gradient(270deg, #3BF686 50.52%, #4CA9FF 89.58%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.next-text {
-  background: linear-gradient(288.43deg,#ff1e56 28.29%,#9c51a1 78.78%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
