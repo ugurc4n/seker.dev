@@ -84,7 +84,7 @@ export const content = {
       present: 'Günümüz',
       items: [
         {
-          company: 'HangiPara', role: 'Senior Frontend Developer', start: '10/2024', end: null,
+          company: 'HangiPara', role: 'Senior Frontend Developer', start: '10/2024', end: '11/2026',
           desc: 'Bireysel ve kurumsal kullanıcılar için açık bankacılık, dijital cüzdan ve POS platformu.',
           points: [
             'TCMB ve bağımsız denetim şirketlerinin denetimlerinden geçen açık bankacılık, POS ve üye işyeri altyapısında rol aldım.',
@@ -186,7 +186,7 @@ export const content = {
       present: 'Present',
       items: [
         {
-          company: 'HangiPara', role: 'Senior Frontend Developer', start: '10/2024', end: null,
+          company: 'HangiPara', role: 'Senior Frontend Developer', start: '10/2024', end: '11/2026',
           desc: 'Open banking, digital wallet and POS platform for consumers and businesses.',
           points: [
             'Helped build open banking, POS and merchant infrastructure that passed Central Bank of Türkiye (CBRT) and independent audits.',
