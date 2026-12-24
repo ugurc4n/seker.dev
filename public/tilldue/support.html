@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Destek · Kalan / Tilldue</title>
-<meta name="description" content="Kalan / Tilldue destek ve sık sorulan sorular — Tilldue support and FAQ">
+<title>Destek · Tilldue</title>
+<meta name="description" content="Tilldue destek ve sık sorulan sorular — Tilldue support and FAQ">
 <style>
   :root {
     --bg: #ffffff;
@@ -74,7 +74,7 @@
 <body>
 <main>
   <header>
-    <span class="brand">Kalan · Tilldue</span>
+    <span class="brand">Tilldue</span>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" data-set="tr" aria-pressed="true">TR</button>
       <button type="button" data-set="en" aria-pressed="false">EN</button>
@@ -84,10 +84,10 @@
   <!-- TÜRKÇE -->
   <article data-lang="tr">
     <h1>Destek</h1>
-    <p class="lede">Garanti, belge, abonelik, gıda ve ilaçların bitiş tarihlerini takip eden Kalan için yardım.</p>
+    <p class="lede">Garanti, belge, abonelik, gıda ve ilaçların bitiş tarihlerini takip eden Tilldue için yardım.</p>
 
     <div class="contact">
-      <p>Sorun, öneri ya da hata bildirimi için: <a href="mailto:ugur@seker.dev?subject=Kalan%20destek">ugur@seker.dev</a><br>Genelde 1–2 iş günü içinde dönüyorum. Yazarken iOS sürümünü ve sorunu kısaca anlatman yeterli.</p>
+      <p>Sorun, öneri ya da hata bildirimi için: <a href="mailto:ugur@seker.dev?subject=Tilldue%20destek">ugur@seker.dev</a><br>Genelde 1–2 iş günü içinde dönüyorum. Yazarken iOS sürümünü ve sorunu kısaca anlatman yeterli.</p>
     </div>
 
     <h2>Sık sorulan sorular</h2>
@@ -96,7 +96,7 @@
       <summary>Ücretsiz sürümde neler var?</summary>
       <div>
         <p>Ücretsiz sürümde 10 aktif kayıt tutabilir ve her kayıt için bir hatırlatma kurabilirsin. Arşivlenen ya da kullanılıp biten kayıtlar bu 10'a sayılmaz.</p>
-        <p>Kalan Pro; sınırsız kayıt, kayıt başına birden fazla hatırlatma (ör. pasaport bitmeden 3 ay ve 2 hafta önce) ve yedeği dışa aktarma ekler.</p>
+        <p>Tilldue Pro; sınırsız kayıt, kayıt başına birden fazla hatırlatma (ör. pasaport bitmeden 3 ay ve 2 hafta önce) ve yedeği dışa aktarma ekler.</p>
       </div>
     </details>
 
@@ -110,7 +110,7 @@
     <details>
       <summary>Aboneliğimi nasıl iptal ederim?</summary>
       <div>
-        <p>iPhone'da <strong>Ayarlar → [adın] → Abonelikler → Kalan Pro</strong> bölümünden iptal edebilirsin. İptal, dönem bitmeden en az 24 saat önce yapılmalıdır; mevcut dönemin sonuna kadar Pro açık kalır.</p>
+        <p>iPhone'da <strong>Ayarlar → [adın] → Abonelikler → Tilldue Pro</strong> bölümünden iptal edebilirsin. İptal, dönem bitmeden en az 24 saat önce yapılmalıdır; mevcut dönemin sonuna kadar Pro açık kalır.</p>
         <p>Ömür boyu (tek seferlik) satın alım bir abonelik değildir, yenilenmez ve iptal gerektirmez.</p>
       </div>
     </details>
@@ -126,11 +126,11 @@
       <summary>Hatırlatmalar gelmiyor</summary>
       <div>
         <ol>
-          <li>iPhone'da <strong>Ayarlar → Bildirimler → Kalan</strong> bölümünden bildirimlerin açık olduğunu kontrol et.</li>
+          <li>iPhone'da <strong>Ayarlar → Bildirimler → Tilldue</strong> bölümünden bildirimlerin açık olduğunu kontrol et.</li>
           <li>Uygulamada <strong>Ayarlar → Bildirim saati</strong>'ne bak; hatırlatmalar o saatte gelir.</li>
           <li>Odak / Rahatsız Etme modu açıksa bildirimler susturulabilir.</li>
         </ol>
-        <p>iOS bir uygulamanın aynı anda en fazla 64 bekleyen bildirimine izin verir. Kalan, en yakın 60 hatırlatmayı planlar ve uygulamayı her açtığında listeyi yeniler; çok sayıda kaydın varsa uygulamayı ara sıra açman yeterli.</p>
+        <p>iOS bir uygulamanın aynı anda en fazla 64 bekleyen bildirimine izin verir. Tilldue, en yakın 60 hatırlatmayı planlar ve uygulamayı her açtığında listeyi yeniler; çok sayıda kaydın varsa uygulamayı ara sıra açman yeterli.</p>
       </div>
     </details>
 
@@ -237,7 +237,7 @@
     var privacy = document.getElementById('privacy-link');
     function set(lang) {
       root.lang = lang;
-      document.title = lang === 'tr' ? 'Destek · Kalan' : 'Support · Tilldue';
+      document.title = lang === 'tr' ? 'Destek · Tilldue' : 'Support · Tilldue';
       privacy.href = '/tilldue/privacy#' + lang;
       privacy.textContent = lang === 'tr' ? 'Gizlilik politikası' : 'Privacy policy';
       buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === lang)); });
